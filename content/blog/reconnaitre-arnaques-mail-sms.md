@@ -1,5 +1,6 @@
 ---
 title: "Arnaques par mail et SMS : comment les reconnaître (et quoi faire)"
+seoTitle: "Arnaques par mail et SMS : comment les reconnaître"
 description: "Faux SMS de colis, faux support, mail de votre banque… Voici comment reconnaître les arnaques les plus courantes et les bons réflexes, expliqués simplement."
 date: 2026-07-01
 tags: [Sécurité, Arnaques]

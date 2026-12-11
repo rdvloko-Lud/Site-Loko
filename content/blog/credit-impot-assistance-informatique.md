@@ -1,5 +1,6 @@
 ---
 title: "Dépannage informatique et crédit d'impôt : comment ça marche ?"
+seoTitle: "Crédit d'impôt et dépannage informatique | Loko"
 description: "Aide informatique à domicile aux Sables d'Olonne : ce qui ouvre droit au crédit d'impôt de 50 %, ce qui n'y ouvre pas droit et les justificatifs à garder."
 date: 2026-12-09
 tags: [Crédit d'impôt, Services à la personne]

@@ -4,7 +4,7 @@ export const BLOG_POSTS = [
   {
     "slug": "nouveau-telephone-noel-transfert",
     "title": "Nouveau téléphone à Noël : tout transférer sans rien perdre",
-    "seoTitle": "Nouveau téléphone à Noël : tout transférer sans rien perdre | Blog Loko",
+    "seoTitle": "Nouveau téléphone à Noël : tout transférer | Loko",
     "description": "Photos, contacts, WhatsApp, applications bancaires : la marche à suivre pour passer à un nouveau téléphone sans rien perdre, expliquée simplement.",
     "cover": "",
     "ogImage": "/blog-og/nouveau-telephone-noel-transfert.jpg",
@@ -20,9 +20,27 @@ export const BLOG_POSTS = [
     "html": "<p>Un téléphone neuf sous le sapin, c'est une joie… jusqu'au moment de retrouver ses photos et ses contacts. Voici l'ordre dans lequel procéder pour ne rien perdre.</p>\n<h2>Avant de toucher au nouveau</h2>\n<ol><li><strong>Gardez l'ancien téléphone intact.</strong> Ne l'effacez pas, ne le revendez pas tout de suite.</li><li><strong>Retrouvez vos mots de passe</strong> : le compte Apple ou le compte Google, et la boîte mail qui va avec.</li><li><strong>Sauvegardez l'ancien</strong> (iCloud, compte Google ou copie sur un ordinateur) et vérifiez la date de la dernière sauvegarde.</li><li><strong>Branchez les deux téléphones</strong> et connectez-les au Wi-Fi. Prévoyez du temps : avec beaucoup de photos, cela peut durer plus d'une heure.</li></ol>\n<h2>Pendant le transfert</h2>\n<p>Les téléphones récents proposent le transfert au premier démarrage : posez l'ancien à côté du neuf et suivez les écrans. D'un iPhone vers un iPhone, ou d'un Android vers un Android, c'est le cas le plus simple. Si vous changez de famille (Android vers iPhone ou l'inverse), Apple et Google proposent chacun une méthode, mais tout ne suit pas toujours.</p>\n<h2>Ce qu'on oublie le plus souvent</h2>\n<ul><li><strong>WhatsApp</strong> : sauvegardez les discussions avant de changer.</li><li><strong>Les applications bancaires</strong> : il faut souvent réactiver le nouveau téléphone, parfois avec un délai imposé par la banque.</li><li><strong>Les codes de connexion</strong> (applications d'authentification) : transférez-les tant que l'ancien fonctionne.</li><li><strong>La carte SIM ou eSIM</strong> : vérifiez auprès de votre opérateur comment la déplacer.</li></ul>\n<blockquote>La règle à retenir : on n'efface l'ancien téléphone qu'après avoir tout vérifié sur le nouveau.</blockquote>\n<h2>Avant de donner ou revendre l'ancien</h2>\n<p>Vérifiez vos photos, vos contacts et vos messages pendant quelques jours. Ensuite, déconnectez votre compte Apple ou Google, puis réinitialisez l'appareil.</p>\n<p>Si vous préférez être accompagné, je me déplace à domicile aux Sables d'Olonne et alentours pour faire le transfert avec vous et prendre en main le nouveau téléphone.</p>"
   },
   {
+    "slug": "installer-appareils-offerts-noel",
+    "title": "Ordinateur, tablette ou téléphone offert à Noël : bien l'installer",
+    "seoTitle": "Cadeau high-tech à Noël : bien l'installer | Loko",
+    "description": "Nouvel ordinateur, tablette ou smartphone sous le sapin aux Sables d'Olonne ? Installation, comptes, transfert des données et sécurité, dans le bon ordre.",
+    "cover": "",
+    "ogImage": "/blog-og/installer-appareils-offerts-noel.jpg",
+    "date": "2026-12-11",
+    "dateLabel": "11 décembre 2026",
+    "readingMinutes": 2,
+    "tags": [
+      "Noël",
+      "Installation"
+    ],
+    "relatedHref": "/transfert-donnees-sauvegarde-les-sables-dolonne",
+    "relatedLabel": "Installation & transfert de données",
+    "html": "<p>Le paquet est ouvert, l'appareil est magnifique… et la première question arrive : « on commence par quoi ? ». Voici le bon ordre, que ce soit pour un ordinateur, une tablette ou un téléphone.</p>\n<h2>Avant d'allumer</h2>\n<ul><li><strong>Chargez l'appareil</strong> et gardez le chargeur branché pendant l'installation.</li><li><strong>Ayez le code Wi-Fi</strong> sous la main (souvent sur une étiquette de la box).</li><li><strong>Retrouvez vos identifiants</strong> : adresse mail, compte Apple, Google ou Microsoft.</li><li><strong>Gardez l'ancien appareil</strong> tel quel, sans rien effacer.</li></ul>\n<h2>Un nouvel ordinateur</h2>\n<ol><li>Suivez l'assistant de démarrage et connectez le Wi-Fi.</li><li>Lancez les <strong>mises à jour</strong> avant d'installer quoi que ce soit.</li><li>Copiez vos documents et vos photos depuis l'ancien ordinateur (disque dur externe ou stockage en ligne).</li><li>Retrouvez vos <strong>mails et vos favoris</strong> Internet.</li><li>Reconnectez l'<strong>imprimante</strong>.</li></ol>\n<h2>Une nouvelle tablette</h2>\n<p>Connectez-la au même compte que votre téléphone pour retrouver photos et contacts. Agrandissez le texte, retirez les applications inutiles et placez les essentielles sur le premier écran : c'est ce qui change tout pour une personne qui débute.</p>\n<h2>Un nouveau téléphone</h2>\n<p>Le transfert se fait généralement au premier démarrage, avec l'ancien téléphone posé à côté. Le détail est dans l'article <a href=\"/blog/nouveau-telephone-noel-transfert\">tout transférer sans rien perdre</a>.</p>\n<h2>Les réglages à ne pas oublier</h2>\n<ul><li>Un <strong>code de verrouillage</strong> (ou l'empreinte, ou le visage).</li><li>La <strong>sauvegarde automatique</strong>, et un coup d'œil sur la place disponible.</li><li>La fonction <strong>Localiser</strong>, utile en cas de perte.</li><li>Des applications installées <strong>uniquement depuis les boutiques officielles</strong>.</li></ul>\n<blockquote>Pensez à noter les identifiants créés dans un endroit sûr : ce sont eux qui manquent le plus souvent quelques mois plus tard.</blockquote>\n<h2>Et l'ancien appareil ?</h2>\n<p>Attendez quelques jours, vérifiez que tout est bien arrivé, puis déconnectez vos comptes et réinitialisez-le avant de le donner ou de le revendre.</p>\n<p>Vous préférez qu'on s'en occupe ensemble ? Je viens installer votre ordinateur, tablette ou téléphone à domicile, aux Sables d'Olonne et alentours, transférer vos données et vous le prendre en main.</p>"
+  },
+  {
     "slug": "ordinateur-infecte-fausse-alerte",
     "title": "Fausse alerte virus avec un numéro à appeler : que faire ?",
-    "seoTitle": "Fausse alerte virus avec un numéro à appeler : que faire ? | Blog Loko",
+    "seoTitle": "Fausse alerte virus : que faire ? | Loko",
     "description": "Une page bloque votre écran et demande d'appeler un « support Microsoft » ? Voici comment la fermer et quoi faire si vous avez déjà appelé.",
     "cover": "",
     "ogImage": "/blog-og/ordinateur-infecte-fausse-alerte.jpg",
@@ -40,7 +58,7 @@ export const BLOG_POSTS = [
   {
     "slug": "credit-impot-assistance-informatique",
     "title": "Dépannage informatique et crédit d'impôt : comment ça marche ?",
-    "seoTitle": "Dépannage informatique et crédit d'impôt : comment ça marche ? | Blog Loko",
+    "seoTitle": "Crédit d'impôt et dépannage informatique | Loko",
     "description": "Aide informatique à domicile aux Sables d'Olonne : ce qui ouvre droit au crédit d'impôt de 50 %, ce qui n'y ouvre pas droit et les justificatifs à garder.",
     "cover": "",
     "ogImage": "/blog-og/credit-impot-assistance-informatique.jpg",
@@ -58,7 +76,7 @@ export const BLOG_POSTS = [
   {
     "slug": "pc-qui-rame-windows-10",
     "title": "Votre PC rame ou tourne encore sous Windows 10 : faut-il le changer ?",
-    "seoTitle": "Votre PC rame ou tourne encore sous Windows 10 : faut-il le changer ? | Blog Loko",
+    "seoTitle": "PC lent ou sous Windows 10 : faut-il le changer ?",
     "description": "Windows 10 n'est plus mis à jour depuis octobre 2025 et votre ordinateur s'essouffle ? Avant d'en racheter un, voici ce qui se répare vraiment, et quand changer devient raisonnable.",
     "cover": "/blog/pc-qui-rame-windows-10.jpg",
     "ogImage": "/blog/pc-qui-rame-windows-10.jpg",
@@ -76,7 +94,7 @@ export const BLOG_POSTS = [
   {
     "slug": "reconnaitre-arnaques-mail-sms",
     "title": "Arnaques par mail et SMS : comment les reconnaître (et quoi faire)",
-    "seoTitle": "Arnaques par mail et SMS : comment les reconnaître (et quoi faire) | Blog Loko",
+    "seoTitle": "Arnaques par mail et SMS : comment les reconnaître",
     "description": "Faux SMS de colis, faux support, mail de votre banque… Voici comment reconnaître les arnaques les plus courantes et les bons réflexes, expliqués simplement.",
     "cover": "/blog/reconnaitre-arnaques-mail-sms.jpg",
     "ogImage": "/blog/reconnaitre-arnaques-mail-sms.jpg",
@@ -94,7 +112,7 @@ export const BLOG_POSTS = [
   {
     "slug": "wifi-rame-le-soir",
     "title": "Pourquoi votre Wi-Fi rame le soir (et comment y remédier)",
-    "seoTitle": "Pourquoi votre Wi-Fi rame le soir (et comment y remédier) | Blog Loko",
+    "seoTitle": "Pourquoi votre Wi-Fi rame le soir ? Nos solutions",
     "description": "Votre connexion ralentit tous les soirs aux Sables d'Olonne ? Voici les causes les plus fréquentes et des solutions simples à tester chez vous avant d'appeler.",
     "cover": "/blog/wifi-rame-le-soir.jpg",
     "ogImage": "/blog/wifi-rame-le-soir.jpg",

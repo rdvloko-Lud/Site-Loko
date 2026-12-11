@@ -9,13 +9,54 @@
 | Facebook, Instagram, LinkedIn | Liés depuis le site (contenu non vérifié) | Partager les articles |
 | JeMePropose | **Absent** | Déposer une annonce gratuite |
 
-## À créer (présence non vérifiée : chercher « Loko » avant, pour éviter les doublons)
-1. Bing Places (import direct depuis la fiche Google) : https://www.bingplaces.com
-2. Apple (Plans) : https://business.apple.com
-3. Annuaire officiel des services à la personne (déclaration NOVA) : https://www.servicesalapersonne.gouv.fr
-4. Yelp, Cylex, Hoodspot (gratuits)
-5. Mairie des Sables d'Olonne et mairies voisines : annuaire des commerçants et artisans, bulletin municipal
-6. Réseaux d'entrepreneurs ou associations dont vous êtes membre : demander un lien dans leur annuaire
+## Grand listing des annuaires
+Présence et gratuité non vérifiées une par une : chercher « Loko » avant de créer, et refuser les options payantes.
+
+### 1. À faire en premier (cartes et moteurs)
+- [ ] Google Business (déjà fait)
+- [ ] Bing Places : https://www.bingplaces.com
+- [ ] Apple Plans : https://business.apple.com
+- [x] PagesJaunes (fiche en place, demander des avis)
+- [ ] Mappy : https://fr.mappy.com
+- [ ] Waze : https://www.waze.com/business
+- [ ] OpenStreetMap : https://www.openstreetmap.org
+
+### 2. Annuaires généralistes
+- [ ] Yelp : https://biz.yelp.fr
+- [ ] Cylex : https://www.cylex-locale.fr
+- [ ] Hoodspot : https://www.hoodspot.fr
+- [ ] Justacoté : https://www.justacote.com
+- [ ] 118712 : https://www.118712.fr
+- [ ] 118000 : https://www.118000.fr
+- [ ] Kompass : https://fr.kompass.com
+- [ ] Europages : https://www.europages.fr
+- [ ] Mairie.com : https://www.mairie.com
+
+### 3. Services à la personne et seniors
+- [ ] Annuaire officiel : https://www.servicesalapersonne.gouv.fr
+- [ ] Besoin-aides : https://besoin-aides.fr
+- [ ] Mon-presta : https://mon-presta.fr
+- [ ] AlloAdom : https://www.alloadom.fr
+- [ ] Bourse aux services : https://www.bourseauxservices.com
+- [ ] Terre des Seniors : https://www.terre-des-seniors.fr
+- [ ] Aide aux seniors : https://aideauxseniors.fr
+- [ ] 123 Services à domicile (payant, environ 2 €/mois) : https://123-services-a-domicile.com
+
+### 4. Petites annonces et mise en relation
+- [x] AlloVoisins (fiche en place)
+- [ ] JeMePropose : https://www.jemepropose.com
+- [ ] Leboncoin, rubrique Services : https://www.leboncoin.fr
+- [ ] Voscours (cours informatique) : https://www.voscours.fr
+- [ ] Superprof (cours informatique) : https://www.superprof.fr
+- [ ] Yoojo : https://yoojo.fr
+- [ ] Nextdoor (page entreprise) : https://business.nextdoor.com
+
+### 5. Local (Sables d'Olonne et Vendée)
+- [ ] J'achète Sablais : https://www.jachetesablais.fr
+- [ ] eTerritoire (vérifier la fiche) : https://www.eterritoire.fr
+- [ ] Bonjour Artisan : https://www.bonjour-artisan.net
+- [ ] Mairies des communes desservies
+- [ ] CCI Vendée et réseaux d'entrepreneurs
 
 ## Pages qui peuvent parler de vous
 - Presse locale (Le Journal des Sables, Ouest-France) : sujet « arnaques au faux support, les bons réflexes ».

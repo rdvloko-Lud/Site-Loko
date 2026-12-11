@@ -1,5 +1,6 @@
 ---
 title: "Nouveau téléphone à Noël : tout transférer sans rien perdre"
+seoTitle: "Nouveau téléphone à Noël : tout transférer | Loko"
 description: "Photos, contacts, WhatsApp, applications bancaires : la marche à suivre pour passer à un nouveau téléphone sans rien perdre, expliquée simplement."
 date: 2026-12-11
 tags: [Smartphone, Données]

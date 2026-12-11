@@ -175,7 +175,7 @@ const SOCIAL_LINKS = [
 
 const defaultSeo = {
   title:
-    "Dépannage informatique à domicile aux Sables d’Olonne | Formation seniors, TV & box — Loko",
+    "Dépannage informatique à domicile aux Sables d’Olonne | Loko",
   description:
     "Loko intervient à domicile aux Sables d’Olonne : dépannage informatique, assistance informatique au quotidien, formation informatique pour seniors et dépannage TV & box. Crédit d’impôt de 50 %.",
   robots: "index, follow",
@@ -188,13 +188,13 @@ const defaultSeo = {
 const staticPagesSeo = {
   "/": {
     title:
-      "Dépannage informatique à domicile aux Sables d’Olonne | Formation seniors, TV & box — Loko",
+      "Dépannage informatique à domicile aux Sables d’Olonne | Loko",
     description:
       "Loko intervient à domicile aux Sables d’Olonne : dépannage informatique, assistance informatique au quotidien, formation informatique pour seniors et dépannage TV & box. Crédit d’impôt de 50 %.",
   },
 
   "/rendez-vous": {
-    title: "Contact et rendez-vous | Assistance numérique aux Sables d’Olonne — Loko",
+    title: "Contact et rendez-vous aux Sables d’Olonne | Loko",
     description:
       "Prenez rendez-vous avec Loko pour une intervention d’assistance numérique à domicile aux Sables d’Olonne : Wi-Fi, smartphone, ordinateur, TV, imprimante et transfert de données.",
   },
@@ -219,13 +219,13 @@ const staticPagesSeo = {
   },
 
   "/zone-intervention": {
-    title: "Zone d’intervention assistance numérique | Les Sables d’Olonne — Loko",
+    title: "Zone d’intervention autour des Sables d’Olonne | Loko",
     description:
       "Loko intervient à domicile aux Sables d’Olonne, Olonne-sur-Mer, Château-d’Olonne, L’Île-d’Olonne et alentours pour l’aide numérique du quotidien.",
   },
 
   "/blog": {
-    title: "Blog — conseils numériques à domicile aux Sables d’Olonne | Loko",
+    title: "Blog : conseils numériques aux Sables d’Olonne | Loko",
     description:
       "Astuces et conseils simples pour mieux vivre avec vos appareils : Wi-Fi, ordinateur, smartphone, TV et sécurité. Le blog Loko, écrit à partir de cas réels aux Sables d’Olonne.",
   },
@@ -1571,7 +1571,7 @@ const SERVICE_PILLARS = {
     title: "Dépannage informatique",
     art: "ordinateur",
     seoTitle:
-      "Dépannage informatique aux Sables d’Olonne | Mon ordinateur ne s’allume plus — Loko",
+      "Dépannage informatique aux Sables d’Olonne | Loko",
     seoDescription:
       "Mon ordinateur ne s’allume plus, il est lent, l’imprimante ne marche plus, j’ai perdu mes photos : Loko se déplace à domicile aux Sables d’Olonne pour la panne du jour, souvent sous 24 à 48 h. Crédit d’impôt 50 %.",
     hero:
@@ -1715,7 +1715,7 @@ const SERVICE_PILLARS = {
     title: "Assistance informatique",
     art: "assistance",
     seoTitle:
-      "Assistance informatique aux Sables d’Olonne | Suivi à domicile toute l’année — Loko",
+      "Assistance informatique aux Sables d’Olonne | Loko",
     seoDescription:
       "Assistance informatique à domicile aux Sables d’Olonne : quelqu’un qui passe régulièrement pour les mises à jour, les sauvegardes et vos questions du quotidien. Sans abonnement, crédit d’impôt 50 %.",
     hero:
@@ -1862,7 +1862,7 @@ const SERVICE_PILLARS = {
     title: "Dépannage Wi-Fi & Internet",
     art: "wifi",
     seoTitle:
-      "Dépannage Wi-Fi et Internet aux Sables d’Olonne | Wifi qui coupe, box — Loko",
+      "Dépannage Wi-Fi et Internet aux Sables d’Olonne | Loko",
     seoDescription:
       "Mon wifi coupe tout le temps, je n’ai plus internet, la box clignote en rouge : Loko remet votre connexion en place à domicile aux Sables d’Olonne. Installation de box, Wi-Fi faible, appareils qui ne se connectent plus.",
     hero:
@@ -1981,7 +1981,7 @@ const SERVICE_PILLARS = {
     title: "Formation & aide informatique",
     art: "formation",
     seoTitle:
-      "Formation informatique seniors aux Sables d’Olonne | Cours à domicile — Loko",
+      "Formation informatique seniors aux Sables d’Olonne | Loko",
     seoDescription:
       "Formation informatique pour seniors à domicile aux Sables d’Olonne : ordinateur, smartphone, tablette, Internet, mails et démarches en ligne. Cours individuels, à votre rythme, crédit d’impôt 50 %.",
     hero:
@@ -2111,7 +2111,7 @@ const SERVICE_PILLARS = {
     title: "Aide & dépannage smartphone",
     art: "smartphone",
     seoTitle:
-      "Aide et dépannage smartphone aux Sables d’Olonne | iPhone, Android à domicile — Loko",
+      "Aide smartphone iPhone et Android aux Sables d’Olonne | Loko",
     seoDescription:
       "Loko vous aide avec votre smartphone à domicile aux Sables d’Olonne : iPhone ou Android difficile à utiliser, stockage plein, réglages, applications, mails. À votre rythme.",
     hero:
@@ -2177,7 +2177,7 @@ const SERVICE_PILLARS = {
     title: "Dépannage TV & appareils connectés",
     art: "tv",
     seoTitle:
-      "Dépannage TV et box TV aux Sables d’Olonne | Écran noir, aucun signal — Loko",
+      "Dépannage TV et box TV aux Sables d’Olonne | Loko",
     seoDescription:
       "Ma TV ne s’allume plus, écran noir, « aucun signal », box TV bloquée, Netflix qui ne se lance plus : Loko intervient à domicile aux Sables d’Olonne, souvent le jour même. Crédit d’impôt 50 %.",
     hero:
@@ -2300,7 +2300,7 @@ const SERVICE_PILLARS = {
     title: "Transfert de données & sauvegarde",
     art: "data",
     seoTitle:
-      "Récupérer ses photos et transférer ses données aux Sables d’Olonne — Loko",
+      "Transfert de photos et données aux Sables d’Olonne | Loko",
     seoDescription:
       "Je veux récupérer mes photos, je change de téléphone, j’ai peur de tout perdre : Loko transfère et sauvegarde vos données à domicile aux Sables d’Olonne. Photos, contacts, messages et documents.",
     hero:
@@ -2554,7 +2554,10 @@ function makeCityPage(c) {
   const at = cityAt(c);
   return {
     title: `Assistance numérique à domicile ${at}`,
-    seoTitle: `Assistance numérique à domicile ${at} | Loko`,
+    seoTitle:
+      `Assistance numérique à domicile ${at} | Loko`.length <= 60
+        ? `Assistance numérique à domicile ${at} | Loko`
+        : `Aide informatique ${at} | Loko`,
     seoDescription:
       enrichment?.seoDescription ||
       `Loko vous aide à domicile ${at} (à ~${c.timeMin} min des Sables d’Olonne) : Internet, Wi-Fi, smartphone, ordinateur, TV et dépannage du quotidien. Crédit d’impôt 50 %.`,

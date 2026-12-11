@@ -1,5 +1,6 @@
 ---
 title: "Fausse alerte virus avec un numéro à appeler : que faire ?"
+seoTitle: "Fausse alerte virus : que faire ? | Loko"
 description: "Une page bloque votre écran et demande d'appeler un « support Microsoft » ? Voici comment la fermer et quoi faire si vous avez déjà appelé."
 date: 2026-12-10
 tags: [Sécurité, Arnaques]

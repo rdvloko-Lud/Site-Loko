@@ -1,5 +1,6 @@
 ---
 title: "Votre PC rame ou tourne encore sous Windows 10 : faut-il le changer ?"
+seoTitle: "PC lent ou sous Windows 10 : faut-il le changer ?"
 description: "Windows 10 n'est plus mis à jour depuis octobre 2025 et votre ordinateur s'essouffle ? Avant d'en racheter un, voici ce qui se répare vraiment, et quand changer devient raisonnable."
 date: 2026-09-07
 tags: [Windows, Ordinateur]
