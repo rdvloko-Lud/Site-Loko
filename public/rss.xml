@@ -6,7 +6,28 @@
     <atom:link href="https://www.lokofr.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Astuces et conseils simples pour mieux vivre avec vos appareils : Wi-Fi, ordinateur, smartphone, TV et sécurité. Le blog Loko, écrit à partir de cas réels aux Sables d’Olonne.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 07 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Nouveau téléphone à Noël : tout transférer sans rien perdre</title>
+      <link>https://www.lokofr.com/blog/nouveau-telephone-noel-transfert</link>
+      <guid isPermaLink="true">https://www.lokofr.com/blog/nouveau-telephone-noel-transfert</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Photos, contacts, WhatsApp, applications bancaires : la marche à suivre pour passer à un nouveau téléphone sans rien perdre, expliquée simplement.</description>
+    </item>
+    <item>
+      <title>Fausse alerte virus avec un numéro à appeler : que faire ?</title>
+      <link>https://www.lokofr.com/blog/ordinateur-infecte-fausse-alerte</link>
+      <guid isPermaLink="true">https://www.lokofr.com/blog/ordinateur-infecte-fausse-alerte</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Une page bloque votre écran et demande d'appeler un « support Microsoft » ? Voici comment la fermer et quoi faire si vous avez déjà appelé.</description>
+    </item>
+    <item>
+      <title>Dépannage informatique et crédit d'impôt : comment ça marche ?</title>
+      <link>https://www.lokofr.com/blog/credit-impot-assistance-informatique</link>
+      <guid isPermaLink="true">https://www.lokofr.com/blog/credit-impot-assistance-informatique</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Aide informatique à domicile aux Sables d'Olonne : ce qui ouvre droit au crédit d'impôt de 50 %, ce qui n'y ouvre pas droit et les justificatifs à garder.</description>
+    </item>
     <item>
       <title>Votre PC rame ou tourne encore sous Windows 10 : faut-il le changer ?</title>
       <link>https://www.lokofr.com/blog/pc-qui-rame-windows-10</link>

@@ -153,7 +153,7 @@ const BUSINESS_LOGO = `${SITE_URL}/logo-loko.webp`;
 const BUSINESS_ADDRESS = {
   "@type": "PostalAddress",
   addressLocality: "Les Sables d’Olonne",
-  postalCode: "85100",
+  postalCode: "85340",
   addressCountry: "FR",
 };
 
@@ -2542,14 +2542,22 @@ function cityNeighborHref(name) {
   return match ? `/aide-informatique-${match.slug}` : null;
 }
 
+// Préposition correcte devant le nom de commune ("aux Achards", pas "à Les Achards").
+function cityAt(c) {
+  if (c.slug === "les-achards") return "aux Achards";
+  if (c.slug === "chateau-d-olonne") return `au ${c.name}`;
+  return `à ${c.name}`;
+}
+
 function makeCityPage(c) {
   const enrichment = getCityEnrichment(c.slug);
+  const at = cityAt(c);
   return {
-    title: `Assistance numérique à domicile à ${c.name}`,
-    seoTitle: `Assistance numérique à domicile à ${c.name} | Loko`,
+    title: `Assistance numérique à domicile ${at}`,
+    seoTitle: `Assistance numérique à domicile ${at} | Loko`,
     seoDescription:
       enrichment?.seoDescription ||
-      `Loko vous aide à domicile à ${c.name} (à ~${c.timeMin} min des Sables d’Olonne) : Internet, Wi-Fi, smartphone, ordinateur, TV et dépannage du quotidien. Crédit d’impôt 50 %.`,
+      `Loko vous aide à domicile ${at} (à ~${c.timeMin} min des Sables d’Olonne) : Internet, Wi-Fi, smartphone, ordinateur, TV et dépannage du quotidien. Crédit d’impôt 50 %.`,
     intro: c.local,
     faq: enrichment?.faq || [],
     citySlug: c.slug,
@@ -3860,7 +3868,7 @@ function ZoneInterventionPage() {
                   key={c.slug}
                   href={`/aide-informatique-${c.slug}`}
                   title={c.name}
-                  text={`Intervention à domicile à ${c.name} (à ~${c.timeMin} min des Sables d’Olonne) : ordinateur, Wi-Fi, smartphone, TV et formation numérique.`}
+                  text={`Intervention à domicile ${cityAt(c)} (à ~${c.timeMin} min des Sables d’Olonne) : ordinateur, Wi-Fi, smartphone, TV et formation numérique.`}
                 />
               ))}
             </div>
@@ -5152,8 +5160,8 @@ function RendezVousPage() {
 function PlanDuSitePage() {
   const cityLinks = NEARBY_CITIES.map((city) => ({
     href: `/aide-informatique-${city.slug}`,
-    title: `Aide informatique à ${city.name}`,
-    text: `Assistance numérique à domicile à ${city.name} et alentours.`,
+    title: `Aide informatique ${cityAt(city)}`,
+    text: `Assistance numérique à domicile ${cityAt(city)} et alentours.`,
   }));
 
   const links = [
@@ -7473,7 +7481,7 @@ function CityLocalBlock({ city }) {
           }}
         >
           {city.local ||
-            `Assistance numérique à domicile à ${city.name} et dans les communes voisines, à ~${city.timeMin} minutes des Sables d’Olonne.`}
+            `Assistance numérique à domicile ${cityAt(city)} et dans les communes voisines, à ~${city.timeMin} minutes des Sables d’Olonne.`}
         </p>
         <div
           style={{

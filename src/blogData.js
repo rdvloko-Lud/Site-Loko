@@ -2,6 +2,60 @@
 // Source : content/blog/*.md
 export const BLOG_POSTS = [
   {
+    "slug": "nouveau-telephone-noel-transfert",
+    "title": "Nouveau téléphone à Noël : tout transférer sans rien perdre",
+    "seoTitle": "Nouveau téléphone à Noël : tout transférer sans rien perdre | Blog Loko",
+    "description": "Photos, contacts, WhatsApp, applications bancaires : la marche à suivre pour passer à un nouveau téléphone sans rien perdre, expliquée simplement.",
+    "cover": "",
+    "ogImage": "/blog-og/nouveau-telephone-noel-transfert.jpg",
+    "date": "2026-12-11",
+    "dateLabel": "11 décembre 2026",
+    "readingMinutes": 2,
+    "tags": [
+      "Smartphone",
+      "Données"
+    ],
+    "relatedHref": "/transfert-donnees-sauvegarde-les-sables-dolonne",
+    "relatedLabel": "Transfert de données & sauvegarde",
+    "html": "<p>Un téléphone neuf sous le sapin, c'est une joie… jusqu'au moment de retrouver ses photos et ses contacts. Voici l'ordre dans lequel procéder pour ne rien perdre.</p>\n<h2>Avant de toucher au nouveau</h2>\n<ol><li><strong>Gardez l'ancien téléphone intact.</strong> Ne l'effacez pas, ne le revendez pas tout de suite.</li><li><strong>Retrouvez vos mots de passe</strong> : le compte Apple ou le compte Google, et la boîte mail qui va avec.</li><li><strong>Sauvegardez l'ancien</strong> (iCloud, compte Google ou copie sur un ordinateur) et vérifiez la date de la dernière sauvegarde.</li><li><strong>Branchez les deux téléphones</strong> et connectez-les au Wi-Fi. Prévoyez du temps : avec beaucoup de photos, cela peut durer plus d'une heure.</li></ol>\n<h2>Pendant le transfert</h2>\n<p>Les téléphones récents proposent le transfert au premier démarrage : posez l'ancien à côté du neuf et suivez les écrans. D'un iPhone vers un iPhone, ou d'un Android vers un Android, c'est le cas le plus simple. Si vous changez de famille (Android vers iPhone ou l'inverse), Apple et Google proposent chacun une méthode, mais tout ne suit pas toujours.</p>\n<h2>Ce qu'on oublie le plus souvent</h2>\n<ul><li><strong>WhatsApp</strong> : sauvegardez les discussions avant de changer.</li><li><strong>Les applications bancaires</strong> : il faut souvent réactiver le nouveau téléphone, parfois avec un délai imposé par la banque.</li><li><strong>Les codes de connexion</strong> (applications d'authentification) : transférez-les tant que l'ancien fonctionne.</li><li><strong>La carte SIM ou eSIM</strong> : vérifiez auprès de votre opérateur comment la déplacer.</li></ul>\n<blockquote>La règle à retenir : on n'efface l'ancien téléphone qu'après avoir tout vérifié sur le nouveau.</blockquote>\n<h2>Avant de donner ou revendre l'ancien</h2>\n<p>Vérifiez vos photos, vos contacts et vos messages pendant quelques jours. Ensuite, déconnectez votre compte Apple ou Google, puis réinitialisez l'appareil.</p>\n<p>Si vous préférez être accompagné, je me déplace à domicile aux Sables d'Olonne et alentours pour faire le transfert avec vous et prendre en main le nouveau téléphone.</p>"
+  },
+  {
+    "slug": "ordinateur-infecte-fausse-alerte",
+    "title": "Fausse alerte virus avec un numéro à appeler : que faire ?",
+    "seoTitle": "Fausse alerte virus avec un numéro à appeler : que faire ? | Blog Loko",
+    "description": "Une page bloque votre écran et demande d'appeler un « support Microsoft » ? Voici comment la fermer et quoi faire si vous avez déjà appelé.",
+    "cover": "",
+    "ogImage": "/blog-og/ordinateur-infecte-fausse-alerte.jpg",
+    "date": "2026-12-10",
+    "dateLabel": "10 décembre 2026",
+    "readingMinutes": 1,
+    "tags": [
+      "Sécurité",
+      "Arnaques"
+    ],
+    "relatedHref": "/depannage-informatique-les-sables-dolonne",
+    "relatedLabel": "Dépannage informatique & sécurité",
+    "html": "<p>Une sirène, un écran rouge, « votre ordinateur est bloqué, appelez ce numéro ». C'est impressionnant, et c'est fait pour. Dans la grande majorité des cas, il s'agit d'une <strong>simple page web</strong> qui imite une alerte.</p>\n<h2>La règle : n'appelez pas</h2>\n<p>Microsoft et Apple n'affichent pas de numéro de téléphone dans une alerte de sécurité. Au bout du fil, un faux technicien cherchera à prendre la main sur votre ordinateur ou à vous faire payer.</p>\n<h2>Fermer la page</h2>\n<ol><li>Sur Windows, <strong>maintenez la touche Échap</strong> quelques secondes pour sortir du plein écran, puis fermez l'onglet.</li><li>Si rien ne bouge, ouvrez le Gestionnaire des tâches avec <strong>Ctrl + Maj + Échap</strong> et fermez le navigateur.</li><li>Sur Mac, utilisez <strong>Option + Commande + Échap</strong> pour forcer à quitter le navigateur.</li><li>En dernier recours, éteignez l'ordinateur avec le bouton d'alimentation.</li></ol>\n<p>Au redémarrage, ne restaurez pas les anciens onglets.</p>\n<h2>Si vous avez déjà appelé</h2>\n<ul><li><strong>Coupez Internet</strong> (Wi-Fi ou câble) pour interrompre la prise en main à distance.</li><li><strong>Appelez votre banque</strong> si vous avez payé ou communiqué une carte.</li><li><strong>Changez vos mots de passe</strong> depuis un autre appareil.</li><li><strong>Faites vérifier l'ordinateur</strong> : le faux technicien a pu installer un logiciel d'accès à distance.</li><li><strong>Gardez les preuves</strong> et demandez conseil sur <a href=\"https://www.cybermalveillance.gouv.fr\" target=\"_blank\" rel=\"noopener noreferrer\">cybermalveillance.gouv.fr</a>. Le service Info Escroqueries répond au <strong>0 805 805 817</strong>.</li></ul>\n<p>Vous avez un doute sur votre ordinateur ? Je me déplace à domicile aux Sables d'Olonne et alentours pour le vérifier avec vous.</p>"
+  },
+  {
+    "slug": "credit-impot-assistance-informatique",
+    "title": "Dépannage informatique et crédit d'impôt : comment ça marche ?",
+    "seoTitle": "Dépannage informatique et crédit d'impôt : comment ça marche ? | Blog Loko",
+    "description": "Aide informatique à domicile aux Sables d'Olonne : ce qui ouvre droit au crédit d'impôt de 50 %, ce qui n'y ouvre pas droit et les justificatifs à garder.",
+    "cover": "",
+    "ogImage": "/blog-og/credit-impot-assistance-informatique.jpg",
+    "date": "2026-12-09",
+    "dateLabel": "9 décembre 2026",
+    "readingMinutes": 1,
+    "tags": [
+      "Crédit d'impôt",
+      "Services à la personne"
+    ],
+    "relatedHref": "/credit-impot",
+    "relatedLabel": "Le crédit d'impôt en détail",
+    "html": "<p>Beaucoup de personnes l'ignorent : l'assistance informatique et Internet à domicile fait partie des <strong>services à la personne</strong>. Pour les prestations éligibles, la moitié de la dépense revient sous forme de crédit d'impôt, y compris si vous n'êtes pas imposable.</p>\n<h2>Ce qui peut en bénéficier</h2>\n<ul><li>La prise en main d'un ordinateur, d'une tablette ou d'un smartphone, chez vous.</li><li>L'installation et la mise en service de votre matériel et de votre connexion.</li><li>L'apprentissage des mails, des démarches en ligne ou de la visio.</li></ul>\n<h2>Ce qui n'en bénéficie pas</h2>\n<ul><li>La <strong>réparation de matériel</strong>.</li><li>La vente de matériel ou de logiciels.</li><li>Une prestation réalisée entièrement à distance ou hors du domicile.</li></ul>\n<h2>Un exemple</h2>\n<p>Une intervention standard à 79 € TTC revient à <strong>39,50 €</strong> après crédit d'impôt, si la prestation est éligible. L'assistance informatique est plafonnée à <strong>3 000 € de dépenses par an</strong> et par foyer.</p>\n<h2>Les justificatifs</h2>\n<p>Vous recevez une <strong>attestation fiscale</strong> à conserver. Au moment de la déclaration, vous reportez le montant payé dans la case prévue pour l'emploi à domicile.</p>\n<p>Les règles peuvent évoluer : en cas de doute, <a href=\"https://www.impots.gouv.fr\" target=\"_blank\" rel=\"noopener noreferrer\">impots.gouv.fr</a> fait référence. Et si vous voulez savoir si votre besoin est éligible, je vous réponds avant l'intervention.</p>"
+  },
+  {
     "slug": "pc-qui-rame-windows-10",
     "title": "Votre PC rame ou tourne encore sous Windows 10 : faut-il le changer ?",
     "seoTitle": "Votre PC rame ou tourne encore sous Windows 10 : faut-il le changer ? | Blog Loko",
