@@ -3,7 +3,7 @@
 ## Où Loko apparaît déjà
 | Site | État | À faire |
 |---|---|---|
-| Fiche Google | 41 avis 5/5 (relevé de novembre) | Publier chaque article en « post » |
+| Fiche Google | 49 avis 5/5 (relevé du 21 décembre) | Publier chaque article en « post » |
 | [PagesJaunes](https://www.pagesjaunes.fr/pros/64407083) | Présent, site et téléphone corrects, **aucun avis** | Demander 3 à 5 avis |
 | [AlloVoisins](https://www.allovoisins.com/p/loko) | Présent, 5 avis 5/5, tarifs à jour, pas de lien vers le site | Voir si le profil accepte un lien |
 | Facebook, Instagram, LinkedIn | Liés depuis le site (contenu non vérifié) | Partager les articles |

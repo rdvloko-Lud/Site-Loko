@@ -40,7 +40,7 @@ const UI_FONT =
 const GOOGLE_REVIEWS_URL =
   "https://www.google.com/search?q=Loko+Les+Sables+d%27Olonne&hl=fr";
 
-// Vrais avis de la page Google de Loko (note 5/5, 41 avis).
+// Vrais avis de la page Google de Loko (note 5/5, 49 avis).
 const GOOGLE_REVIEWS = [
   {
     author: "G-Assist",
@@ -2702,7 +2702,7 @@ function getGlobalBusinessSchema() {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "5",
-      reviewCount: "41",
+      reviewCount: "49",
       bestRating: "5",
       worstRating: "1",
     },
@@ -7738,7 +7738,7 @@ function HomePage({ city = null }) {
     "imprimante",
   ];
   const heroWordIndex = useRotatingWord(heroWords, 1900, animate);
-  const avisCount = useCountUp(41, 1100, animate);
+  const avisCount = useCountUp(49, 1100, animate);
   const fade = (delay) =>
     animate
       ? { animation: `lkFadeUp 0.6s cubic-bezier(0.2,0.7,0.2,1) both ${delay}s` }
@@ -8370,7 +8370,7 @@ function ReviewsBanner() {
           <span style={styles.socialProofStars} aria-hidden="true">
             ★★★★★
           </span>
-          <span style={styles.socialProofText}>41 avis Google</span>
+          <span style={styles.socialProofText}>49 avis Google</span>
         </a>
       </div>
       <div

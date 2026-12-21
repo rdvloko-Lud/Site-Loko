@@ -417,7 +417,20 @@ export default function ChristmasTheme() {
               }}
             >
               <span style={{ display: "inline-block", transform: "scaleX(-1)" }}>
-                🦌🦌🛷
+                🦌🦌
+                <span style={{ position: "relative", display: "inline-block" }}>
+                  🛷
+                  <span
+                    style={{
+                      position: "absolute",
+                      left: "22%",
+                      top: "-34%",
+                      fontSize: "0.72em",
+                    }}
+                  >
+                    🎅
+                  </span>
+                </span>
               </span>
             </div>
           )}
