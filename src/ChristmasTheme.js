@@ -420,16 +420,25 @@ export default function ChristmasTheme() {
                 🦌🦌
                 <span style={{ position: "relative", display: "inline-block" }}>
                   🛷
-                  <span
-                    style={{
-                      position: "absolute",
-                      left: "22%",
-                      top: "-34%",
-                      fontSize: "0.72em",
-                    }}
+                  <svg
+                    viewBox="0 0 40 44"
+                    width="0.95em"
+                    height="1.05em"
+                    style={{ position: "absolute", left: "12%", top: "-52%" }}
                   >
-                    🎅
-                  </span>
+                    <ellipse cx="31" cy="31" rx="8" ry="9" fill="#8a5a2b" />
+                    <path d="M26 24q5-5 10 0" stroke="#5e3a17" strokeWidth="1.6" fill="none" />
+                    <path d="M7 44q-1-17 12-17t12 17z" fill="#d62828" />
+                    <rect x="7" y="36" width="24" height="3" fill="#2b2b2b" />
+                    <circle cx="19" cy="17" r="6.5" fill="#f6c9a0" />
+                    <path d="M12 18q0 14 7 14t7-14q-3 5-7 5t-7-5z" fill="#fff" />
+                    <circle cx="17" cy="16" r="1" fill="#222" />
+                    <circle cx="22" cy="16" r="1" fill="#222" />
+                    <circle cx="19.5" cy="19" r="1.6" fill="#e9967a" />
+                    <path d="M12 14q1-12 11-12 4 0 5 8z" fill="#d62828" />
+                    <rect x="11" y="11" width="16" height="4" rx="2" fill="#fff" />
+                    <circle cx="28" cy="9" r="3" fill="#fff" />
+                  </svg>
                 </span>
               </span>
             </div>
